@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aura Beauty - студия красоты с премиальным уходом, эстетичными процедурами и онлайн-записью."
+    />
+    <title>Aura Beauty - студия красоты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Aura Beauty">
+        <span>AURA BEAUTY</span>
+        <small>студия красоты</small>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" aria-label="Главная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#specialists">Специалисты</a>
+        <a href="#before-after">Фото до/после</a>
+        <a href="#prices">Цены</a>
+        <a href="#certificates">Сертификаты</a>
+        <a href="#booking">Запись онлайн</a>
+        <a href="#packages">Пакеты процедур</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="phone-link" href="tel:+79991234567">+7 (999) 123-45-67</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Ваша красота - наша вдохновение</p>
+          <h1 id="hero-title">AURA BEAUTY</h1>
+          <p class="hero-text">
+            Премиальный уход, безупречный результат и атмосфера эстетики и заботы о вас.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#booking">Записаться онлайн</a>
+            <a class="button button-ghost" href="#services">Посмотреть услуги</a>
+          </div>
+          <div class="hero-features" aria-label="Преимущества">
+            <span>Премиальные материалы</span>
+            <span>Опытные специалисты</span>
+            <span>Индивидуальный подход</span>
+          </div>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/hero-model.jpg" alt="" />
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-labelledby="services-title">
+        <div class="section-head">
+          <h2 id="services-title">Процедуры</h2>
+          <a href="#prices">Все услуги</a>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <img src="assets/service-face.jpg" alt="Уход за лицом" />
+            <div>
+              <h3>Уход за лицом</h3>
+              <p>Комплексный уход, чистки, пилинги</p>
+              <strong>от 2 500 ₽</strong>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="assets/service-nails.jpg" alt="Маникюр" />
+            <div>
+              <h3>Маникюр</h3>
+              <p>Классический, аппаратный, покрытие гель-лак</p>
+              <strong>от 1 500 ₽</strong>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="assets/service-hair.jpg" alt="Укладка волос" />
+            <div>
+              <h3>Укладка волос</h3>
+              <p>Стрижки, укладки, локоны, прически</p>
+              <strong>от 2 000 ₽</strong>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="assets/service-brows.jpg" alt="Брови и ресницы" />
+            <div>
+              <h3>Брови и ресницы</h3>
+              <p>Оформление бровей, ламинирование, наращивание</p>
+              <strong>от 1 500 ₽</strong>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="assets/service-cosmetology.jpg" alt="Косметология" />
+            <div>
+              <h3>Косметология</h3>
+              <p>Аппаратная косметология, инъекции, уходы</p>
+              <strong>от 3 000 ₽</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-section">
+        <div class="section" id="specialists" aria-labelledby="specialists-title">
+          <div class="section-head compact">
+            <h2 id="specialists-title">Специалисты</h2>
+            <a href="#booking">Все специалисты</a>
+          </div>
+          <div class="specialists-grid">
+            <article class="specialist-card">
+              <img src="assets/specialist-anastasia.jpg" alt="Анастасия Иванова" />
+              <h3>Анастасия Иванова</h3>
+              <p>Косметолог-эстетист</p>
+              <span>Стаж 7 лет</span>
+            </article>
+            <article class="specialist-card">
+              <img src="assets/specialist-maria.jpg" alt="Мария Петрова" />
+              <h3>Мария Петрова</h3>
+              <p>Мастер маникюра</p>
+              <span>Стаж 6 лет</span>
+            </article>
+            <article class="specialist-card">
+              <img src="assets/specialist-ekaterina.jpg" alt="Екатерина Смирнова" />
+              <h3>Екатерина Смирнова</h3>
+              <p>Стилист-колорист</p>
+              <span>Стаж 8 лет</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="section" id="before-after" aria-labelledby="before-title">
+          <div class="section-head compact">
+            <h2 id="before-title">Фото до/после</h2>
+            <a href="#contacts">Все работы</a>
+          </div>
+          <div class="before-grid">
+            <article>
+              <img src="assets/before-nails.jpg" alt="Маникюр до и после" />
+              <h3>Маникюр</h3>
+            </article>
+            <article>
+              <img src="assets/before-face.jpg" alt="Уход за лицом до и после" />
+              <h3>Уход за лицом</h3>
+            </article>
+            <article>
+              <img src="assets/before-hair.jpg" alt="Окрашивание и укладка до и после" />
+              <h3>Окрашивание и укладка</h3>
+            </article>
+          </div>
+          <div class="slider-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+      </section>
+
+      <section class="split-section align-start">
+        <div class="section contraindications" aria-labelledby="contra-title">
+          <h2 id="contra-title">Противопоказания</h2>
+          <div class="accordion">
+            <button type="button">Беременность и период лактации</button>
+            <button type="button">Заболевания кожи в острой стадии</button>
+            <button type="button">Онкологические заболевания</button>
+            <button type="button">Сахарный диабет в декомпенсации</button>
+            <button type="button">Индивидуальная непереносимость компонентов</button>
+            <button type="button">Повышенная температура, ОРВИ</button>
+          </div>
+        </div>
+
+        <div class="section" id="certificates" aria-labelledby="certificates-title">
+          <div class="section-head compact">
+            <h2 id="certificates-title">Сертификаты</h2>
+            <a href="#contacts">Все сертификаты</a>
+          </div>
+          <div class="certificates-grid">
+            <img src="assets/certificate-1.jpg" alt="Сертификат Анастасии Ивановой" />
+            <img src="assets/certificate-2.jpg" alt="Сертификат Марии Петровой" />
+            <img src="assets/certificate-3.jpg" alt="Сертификат Екатерины Смирновой" />
+          </div>
+        </div>
+      </section>
+
+      <section class="split-section align-start">
+        <div class="section" id="prices" aria-labelledby="prices-title">
+          <div class="section-head compact">
+            <h2 id="prices-title">Цены</h2>
+            <a href="#booking">Все цены</a>
+          </div>
+          <div class="price-grid">
+            <article class="price-card">
+              <h3>Комплекс «Сияние кожи»</h3>
+              <p>Чистка, пилинг, увлажнение</p>
+              <strong>4 500 ₽</strong>
+              <span>90 мин</span>
+            </article>
+            <article class="price-card">
+              <h3>Маникюр + покрытие гель-лак</h3>
+              <p>Маникюр, выравнивание, покрытие гель-лак</p>
+              <strong>2 200 ₽</strong>
+              <span>90 мин</span>
+            </article>
+            <article class="price-card">
+              <h3>Укладка на средние волосы</h3>
+              <p>Локоны, выпрямление или стайлинг</p>
+              <strong>2 800 ₽</strong>
+              <span>90 мин</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="section booking" id="booking" aria-labelledby="booking-title">
+          <h2 id="booking-title">Онлайн-запись</h2>
+          <div class="booking-panel">
+            <div class="calendar">
+              <div class="calendar-head">Июнь 2026</div>
+              <div class="weekdays"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+              <div class="days">
+                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+                <span>8</span><span>9</span><span>10</span><span>11</span><span class="active">12</span><span>13</span><span>14</span>
+                <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
+                <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+              </div>
+            </div>
+            <div class="times" aria-label="Выберите время">
+              <button type="button">10:00</button>
+              <button type="button">11:00</button>
+              <button type="button" class="selected">12:00</button>
+              <button type="button">13:00</button>
+              <button type="button">14:00</button>
+              <button type="button">15:00</button>
+              <button type="button">16:00</button>
+              <button type="button">17:00</button>
+              <button type="button">18:00</button>
+            </div>
+            <form class="booking-form">
+              <label>
+                Ваше имя
+                <input type="text" name="name" placeholder="Введите имя" required />
+              </label>
+              <label>
+                Телефон
+                <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+              </label>
+              <label>
+                Услуга
+                <select name="service" required>
+                  <option value="">Выберите услугу</option>
+                  <option>Уход за лицом</option>
+                  <option>Маникюр</option>
+                  <option>Укладка волос</option>
+                  <option>Брови и ресницы</option>
+                </select>
+              </label>
+              <button class="button button-primary" type="submit">Записаться</button>
+              <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section packages" id="packages" aria-labelledby="packages-title">
+        <div class="section-head">
+          <h2 id="packages-title">Пакеты процедур</h2>
+          <a href="#booking">Все пакеты</a>
+        </div>
+        <div class="package-grid">
+          <article class="package-card">
+            <div>
+              <h3>Пакет «Идеальный образ»</h3>
+              <ul>
+                <li>Маникюр + покрытие</li>
+                <li>Укладка волос</li>
+                <li>Оформление бровей</li>
+              </ul>
+              <p><strong>5 900 ₽</strong> <del>7 200 ₽</del></p>
+              <a class="mini-button" href="#booking">Подробнее</a>
+            </div>
+            <img src="assets/package-image-1.jpg" alt="Пакет Идеальный образ" />
+          </article>
+          <article class="package-card">
+            <div>
+              <h3>Пакет «Сияние кожи»</h3>
+              <ul>
+                <li>Чистка лица</li>
+                <li>Увлажняющий уход</li>
+                <li>Массаж лица</li>
+              </ul>
+              <p><strong>6 500 ₽</strong> <del>8 200 ₽</del></p>
+              <a class="mini-button" href="#booking">Подробнее</a>
+            </div>
+            <img src="assets/package-image-2.jpg" alt="Пакет Сияние кожи" />
+          </article>
+          <article class="package-card">
+            <div>
+              <h3>Пакет «Премиум уход»</h3>
+              <ul>
+                <li>Маникюр + покрытие</li>
+                <li>Уход за лицом</li>
+                <li>Массаж головы</li>
+              </ul>
+              <p><strong>9 900 ₽</strong> <del>12 700 ₽</del></p>
+              <a class="mini-button" href="#booking">Подробнее</a>
+            </div>
+            <img src="assets/package-image-3.jpg" alt="Пакет Премиум уход" />
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-band" id="contacts" aria-labelledby="contacts-title">
+        <div>
+          <p class="eyebrow">Aura Beauty</p>
+          <h2 id="contacts-title">Красота начинается с заботы</h2>
+          <p>Москва, ул. Петровка, 12. Ежедневно с 10:00 до 21:00.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="tel:+79991234567">Позвонить</a>
+          <a class="button button-ghost" href="#booking">Записаться</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-contact">
+        <p>г. Москва, ул. Красоты, 15</p>
+        <span>(м. Пушкинская)</span>
+      </div>
+      <div class="footer-phone">
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <span>Ежедневно 9:00-21:00</span>
+      </div>
+      <nav class="footer-socials" aria-label="Социальные сети">
+        <a href="#contacts" aria-label="Instagram">◎</a>
+        <a href="#contacts" aria-label="VK">VK</a>
+        <a href="#contacts" aria-label="Telegram">↗</a>
+      </nav>
+      <a class="footer-button" href="#booking">Записаться</a>
+      <div class="footer-legal">
+        <p>© 2026 AURA BEAUTY. Все права защищены.</p>
+        <div>
+          <a href="#contacts">Политика конфиденциальности</a>
+          <a href="#contacts">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
