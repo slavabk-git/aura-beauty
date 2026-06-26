@@ -3,8 +3,11 @@ const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
 const navLinks = document.querySelectorAll(".main-nav a");
 const timeButtons = document.querySelectorAll(".times button");
+const dayButtons = document.querySelectorAll(".days button");
 const accordionButtons = document.querySelectorAll(".accordion button");
 const bookingForm = document.querySelector(".booking-form");
+const selectedDateInput = bookingForm?.querySelector("input[name='date']");
+const selectedTimeInput = bookingForm?.querySelector("input[name='time']");
 
 menuToggle?.addEventListener("click", () => {
   const isOpen = body.classList.toggle("menu-open");
@@ -25,10 +28,23 @@ document.addEventListener("click", (event) => {
   menuToggle?.setAttribute("aria-expanded", "false");
 });
 
+dayButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    dayButtons.forEach((item) => item.classList.remove("active"));
+    button.classList.add("active");
+    if (selectedDateInput) {
+      selectedDateInput.value = `${button.dataset.day} июня 2026`;
+    }
+  });
+});
+
 timeButtons.forEach((button) => {
   button.addEventListener("click", () => {
     timeButtons.forEach((item) => item.classList.remove("selected"));
     button.classList.add("selected");
+    if (selectedTimeInput) {
+      selectedTimeInput.value = button.textContent.trim();
+    }
   });
 });
 
@@ -49,5 +65,14 @@ bookingForm?.addEventListener("submit", (event) => {
     submitButton.textContent = originalText;
     submitButton.disabled = false;
     bookingForm.reset();
+
+    const activeDay = document.querySelector(".days .active");
+    const selectedTime = document.querySelector(".times .selected");
+    if (selectedDateInput && activeDay) {
+      selectedDateInput.value = `${activeDay.dataset.day} июня 2026`;
+    }
+    if (selectedTimeInput && selectedTime) {
+      selectedTimeInput.value = selectedTime.textContent.trim();
+    }
   }, 2200);
 });

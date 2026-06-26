@@ -602,11 +602,30 @@ p {
   font-size: 12px;
 }
 
-.days span {
+.days button {
   display: grid;
   place-items: center;
   aspect-ratio: 1;
+  min-width: 0;
+  border: 0;
   border-radius: 50%;
+  background: transparent;
+  color: #3c312a;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.days button:hover,
+.days button:focus-visible {
+  background: #fff7ef;
+  color: var(--accent-dark);
+  outline: none;
+  transform: translateY(-1px);
 }
 
 .days .active {

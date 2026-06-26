@@ -222,11 +222,11 @@
             <div class="calendar">
               <div class="calendar-head">Июнь 2026</div>
               <div class="weekdays"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
-              <div class="days">
-                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
-                <span>8</span><span>9</span><span>10</span><span>11</span><span class="active">12</span><span>13</span><span>14</span>
-                <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
-                <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+              <div class="days" aria-label="Выберите дату">
+                <button type="button" data-day="1">1</button><button type="button" data-day="2">2</button><button type="button" data-day="3">3</button><button type="button" data-day="4">4</button><button type="button" data-day="5">5</button><button type="button" data-day="6">6</button><button type="button" data-day="7">7</button>
+                <button type="button" data-day="8">8</button><button type="button" data-day="9">9</button><button type="button" data-day="10">10</button><button type="button" data-day="11">11</button><button type="button" class="active" data-day="12">12</button><button type="button" data-day="13">13</button><button type="button" data-day="14">14</button>
+                <button type="button" data-day="15">15</button><button type="button" data-day="16">16</button><button type="button" data-day="17">17</button><button type="button" data-day="18">18</button><button type="button" data-day="19">19</button><button type="button" data-day="20">20</button><button type="button" data-day="21">21</button>
+                <button type="button" data-day="22">22</button><button type="button" data-day="23">23</button><button type="button" data-day="24">24</button><button type="button" data-day="25">25</button><button type="button" data-day="26">26</button><button type="button" data-day="27">27</button><button type="button" data-day="28">28</button>
               </div>
             </div>
             <div class="times" aria-label="Выберите время">
@@ -241,6 +241,8 @@
               <button type="button">18:00</button>
             </div>
             <form class="booking-form">
+              <input type="hidden" name="date" value="12 июня 2026" />
+              <input type="hidden" name="time" value="12:00" />
               <label>
                 Ваше имя
                 <input type="text" name="name" placeholder="Введите имя" required />
