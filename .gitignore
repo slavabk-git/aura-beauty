@@ -5,3 +5,4 @@ dist/
 *.log
 *preview*.png
 coverage/
+.vercel

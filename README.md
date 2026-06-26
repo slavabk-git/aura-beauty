@@ -21,4 +21,8 @@ docker compose up --build
 
 ## Vercel
 
-Проект готов как статический сайт. Для деплоя можно запускать `vercel` из этой папки.
+Production URL: https://aura-beauty-pearl.vercel.app
+
+Project: `slavabprojects/aura-beauty`
+
+Для повторного деплоя можно запускать `pnpm dlx vercel --prod` из этой папки.

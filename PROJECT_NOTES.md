@@ -24,6 +24,9 @@ docker compose up --build
 ```
 
 ## Deployment
+- Production URL: `https://aura-beauty-pearl.vercel.app`
+- Vercel project: `slavabprojects/aura-beauty`
+- Inspect URL: `https://vercel.com/slavabprojects/aura-beauty/2ziJk6HJyhftENCgnCk59e2nsPEm`
 - `vercel.json` is included for clean URLs.
 - Do not commit or expose Vercel tokens.
 
