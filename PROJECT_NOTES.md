@@ -39,3 +39,8 @@ docker compose up --build
 - Footer redesigned to match the user's reference: address, phone/time, socials, CTA, copyright and legal links.
 - Before/after images replaced with crops from the user's second screenshot.
 - Specialist portraits regenerated with imagegen for a more natural look and recropped as stable circular portraits.
+
+## Update - 2026-06-26 Full-Quality Assets
+- Replaced low-resolution screenshot crops with the user's full-quality generated assets.
+- Updated hero, service, before/after, package, and contact background images.
+- Adjusted before/after image ratio to 4:3 and restored captions below the cards.
