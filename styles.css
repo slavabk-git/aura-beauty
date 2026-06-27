@@ -743,7 +743,7 @@ p {
 }
 
 .days .active {
-  background: var(--accent);
+  background: var(--accent-dark);
   color: #fff;
 }
 
@@ -920,7 +920,7 @@ p {
   min-height: 36px;
   margin-top: 10px;
   padding: 0 18px;
-  background: var(--accent);
+  background: var(--accent-dark);
   color: #fff;
   font-size: 12px;
 }
@@ -935,7 +935,7 @@ p {
   border-radius: 8px;
   background:
     linear-gradient(90deg, rgba(25, 21, 18, 0.78), rgba(25, 21, 18, 0.2)),
-    url("assets/reference-full.jpg") center 38% / cover;
+    url("assets/reference-full.webp") center 38% / cover;
   color: #fff;
   overflow: hidden;
 }
@@ -991,7 +991,7 @@ p {
 .footer-contact span,
 .footer-phone span,
 .footer-legal a {
-  color: #8b827b;
+  color: #6f6661;
   font-size: 13px;
   font-weight: 700;
 }
@@ -1054,7 +1054,7 @@ p {
   padding: 0;
   border: 0;
   background: transparent;
-  color: #8b827b;
+  color: #6f6661;
   font-size: 13px;
   font-weight: 700;
   text-align: left;

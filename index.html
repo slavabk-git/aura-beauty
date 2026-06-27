@@ -11,6 +11,7 @@
     <meta name="theme-color" content="#fbf8f4" />
     <meta name="format-detection" content="telephone=no" />
     <link rel="canonical" href="https://aura-beauty-pearl.vercel.app/" />
+    <link rel="preload" as="image" href="/assets/hero-model.webp" type="image/webp" fetchpriority="high" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ru_RU" />
     <meta property="og:site_name" content="Aura Beauty" />
@@ -56,7 +57,7 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Aura Beauty">
+      <a class="brand" href="#top" aria-label="Aura Beauty, студия красоты">
         <span>AURA BEAUTY</span>
         <small>студия красоты</small>
       </a>
@@ -96,7 +97,7 @@
           </div>
         </div>
         <div class="hero-media" aria-hidden="true">
-          <img src="assets/hero-model.jpg" alt="" />
+          <img src="assets/hero-model.webp" alt="" width="900" height="787" fetchpriority="high" decoding="async" />
         </div>
       </section>
 
@@ -107,7 +108,7 @@
         </div>
         <div class="services-grid">
           <article class="service-card">
-            <img src="assets/service-face.jpg" alt="Уход за лицом" />
+            <img src="assets/service-face.webp" alt="Уход за лицом" loading="lazy" decoding="async" />
             <div>
               <h3>Уход за лицом</h3>
               <p>Комплексный уход, чистки, пилинги</p>
@@ -115,7 +116,7 @@
             </div>
           </article>
           <article class="service-card">
-            <img src="assets/service-nails.jpg" alt="Маникюр" />
+            <img src="assets/service-nails.webp" alt="Маникюр" loading="lazy" decoding="async" />
             <div>
               <h3>Маникюр</h3>
               <p>Классический, аппаратный, покрытие гель-лак</p>
@@ -123,7 +124,7 @@
             </div>
           </article>
           <article class="service-card">
-            <img src="assets/service-hair.jpg" alt="Укладка волос" />
+            <img src="assets/service-hair.webp" alt="Укладка волос" loading="lazy" decoding="async" />
             <div>
               <h3>Укладка волос</h3>
               <p>Стрижки, укладки, локоны, прически</p>
@@ -131,7 +132,7 @@
             </div>
           </article>
           <article class="service-card">
-            <img src="assets/service-brows.jpg" alt="Брови и ресницы" />
+            <img src="assets/service-brows.webp" alt="Брови и ресницы" loading="lazy" decoding="async" />
             <div>
               <h3>Брови и ресницы</h3>
               <p>Оформление бровей, ламинирование, наращивание</p>
@@ -139,7 +140,7 @@
             </div>
           </article>
           <article class="service-card">
-            <img src="assets/service-cosmetology.jpg" alt="Косметология" />
+            <img src="assets/service-cosmetology.webp" alt="Косметология" loading="lazy" decoding="async" />
             <div>
               <h3>Косметология</h3>
               <p>Аппаратная косметология, инъекции, уходы</p>
@@ -157,19 +158,19 @@
           </div>
           <div class="specialists-grid">
             <article class="specialist-card">
-              <img src="assets/specialist-anastasia.jpg" alt="Анастасия Иванова" />
+              <img src="assets/specialist-anastasia.webp" alt="Анастасия Иванова" loading="lazy" decoding="async" />
               <h3>Анастасия Иванова</h3>
               <p>Косметолог-эстетист</p>
               <span>Стаж 7 лет</span>
             </article>
             <article class="specialist-card">
-              <img src="assets/specialist-maria.jpg" alt="Мария Петрова" />
+              <img src="assets/specialist-maria.webp" alt="Мария Петрова" loading="lazy" decoding="async" />
               <h3>Мария Петрова</h3>
               <p>Мастер маникюра</p>
               <span>Стаж 6 лет</span>
             </article>
             <article class="specialist-card">
-              <img src="assets/specialist-ekaterina.jpg" alt="Екатерина Смирнова" />
+              <img src="assets/specialist-ekaterina.webp" alt="Екатерина Смирнова" loading="lazy" decoding="async" />
               <h3>Екатерина Смирнова</h3>
               <p>Стилист-колорист</p>
               <span>Стаж 8 лет</span>
@@ -185,9 +186,9 @@
           <div class="before-grid">
             <article class="comparison-card">
               <div class="comparison" data-comparison style="--comparison-position: 50%">
-                <img class="comparison-image" src="assets/comparison-nails-before.jpg" alt="Ногти до маникюра" />
+                <img class="comparison-image" src="assets/comparison-nails-before.webp" alt="Ногти до маникюра" loading="lazy" decoding="async" />
                 <div class="comparison-after" aria-hidden="true">
-                  <img class="comparison-image" src="assets/comparison-nails-after.jpg" alt="" />
+                  <img class="comparison-image" src="assets/comparison-nails-after.webp" alt="" loading="lazy" decoding="async" />
                 </div>
                 <span class="comparison-label comparison-label-before">До</span>
                 <span class="comparison-label comparison-label-after">После</span>
@@ -198,9 +199,9 @@
             </article>
             <article class="comparison-card">
               <div class="comparison" data-comparison style="--comparison-position: 50%">
-                <img class="comparison-image" src="assets/comparison-face-before.jpg" alt="Кожа лица до процедуры" />
+                <img class="comparison-image" src="assets/comparison-face-before.webp" alt="Кожа лица до процедуры" loading="lazy" decoding="async" />
                 <div class="comparison-after" aria-hidden="true">
-                  <img class="comparison-image" src="assets/comparison-face-after.jpg" alt="" />
+                  <img class="comparison-image" src="assets/comparison-face-after.webp" alt="" loading="lazy" decoding="async" />
                 </div>
                 <span class="comparison-label comparison-label-before">До</span>
                 <span class="comparison-label comparison-label-after">После</span>
@@ -211,9 +212,9 @@
             </article>
             <article class="comparison-card">
               <div class="comparison" data-comparison style="--comparison-position: 50%">
-                <img class="comparison-image" src="assets/comparison-hair-before.jpg" alt="Волосы до окрашивания и укладки" />
+                <img class="comparison-image" src="assets/comparison-hair-before.webp" alt="Волосы до окрашивания и укладки" loading="lazy" decoding="async" />
                 <div class="comparison-after" aria-hidden="true">
-                  <img class="comparison-image" src="assets/comparison-hair-after.jpg" alt="" />
+                  <img class="comparison-image" src="assets/comparison-hair-after.webp" alt="" loading="lazy" decoding="async" />
                 </div>
                 <span class="comparison-label comparison-label-before">До</span>
                 <span class="comparison-label comparison-label-after">После</span>
@@ -275,9 +276,9 @@
             <a href="#contacts">Все сертификаты</a>
           </div>
           <div class="certificates-grid">
-            <img src="assets/certificate-1.jpg" alt="Сертификат Анастасии Ивановой" />
-            <img src="assets/certificate-2.jpg" alt="Сертификат Марии Петровой" />
-            <img src="assets/certificate-3.jpg" alt="Сертификат Екатерины Смирновой" />
+            <img src="assets/certificate-1.webp" alt="Сертификат Анастасии Ивановой" loading="lazy" decoding="async" />
+            <img src="assets/certificate-2.webp" alt="Сертификат Марии Петровой" loading="lazy" decoding="async" />
+            <img src="assets/certificate-3.webp" alt="Сертификат Екатерины Смирновой" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
@@ -380,7 +381,7 @@
               <p><strong>5 900 ₽</strong> <del>7 200 ₽</del></p>
               <a class="mini-button" href="#booking">Подробнее</a>
             </div>
-            <img src="assets/package-image-1.jpg" alt="Пакет Идеальный образ" />
+            <img src="assets/package-image-1.webp" alt="Пакет Идеальный образ" loading="lazy" decoding="async" />
           </article>
           <article class="package-card">
             <div>
@@ -393,7 +394,7 @@
               <p><strong>6 500 ₽</strong> <del>8 200 ₽</del></p>
               <a class="mini-button" href="#booking">Подробнее</a>
             </div>
-            <img src="assets/package-image-2.jpg" alt="Пакет Сияние кожи" />
+            <img src="assets/package-image-2.webp" alt="Пакет Сияние кожи" loading="lazy" decoding="async" />
           </article>
           <article class="package-card">
             <div>
@@ -406,7 +407,7 @@
               <p><strong>9 900 ₽</strong> <del>12 700 ₽</del></p>
               <a class="mini-button" href="#booking">Подробнее</a>
             </div>
-            <img src="assets/package-image-3.jpg" alt="Пакет Премиум уход" />
+            <img src="assets/package-image-3.webp" alt="Пакет Премиум уход" loading="lazy" decoding="async" />
           </article>
         </div>
       </section>

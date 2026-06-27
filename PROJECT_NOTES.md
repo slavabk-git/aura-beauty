@@ -57,3 +57,10 @@ docker compose up --build
 - Replaced static collages with draggable comparison sliders for nails, facial care, and hair.
 - Verified range controls at mobile and desktop sizes, including keyboard operation.
 - Telegram booking was activated and confirmed with a successful production test.
+
+## Update - 2026-06-27 Portfolio and performance
+- Added a concise portfolio README and project cover image.
+- Replaced delivered page images with optimized WebP variants and native lazy loading.
+- Added LCP image priority and fixed the remaining Lighthouse contrast and accessible-name issues.
+- Local Lighthouse results: Performance 99, Accessibility 100, Best Practices 100, SEO 100.
+- GitHub repository: `https://github.com/slavabk-git/aura-beauty`.
