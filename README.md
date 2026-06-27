@@ -26,3 +26,15 @@ Production URL: https://aura-beauty-pearl.vercel.app
 Project: `slavabprojects/aura-beauty`
 
 Для повторного деплоя можно запускать `pnpm dlx vercel --prod` из этой папки.
+
+## Telegram-запись
+
+Форма отправляет заявку в `/api/booking`. Перед production-деплоем добавьте в
+настройках проекта Vercel две переменные окружения:
+
+```text
+TELEGRAM_BOT_TOKEN
+TELEGRAM_CHAT_ID
+```
+
+Файл `.env.example` содержит только названия. Настоящие данные нельзя коммитить.

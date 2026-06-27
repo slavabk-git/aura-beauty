@@ -5,9 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Aura Beauty - студия красоты с премиальным уходом, эстетичными процедурами и онлайн-записью."
+      content="Aura Beauty на Петровке: уход за лицом, маникюр, укладки, брови и косметология. Выберите процедуру, дату и время онлайн."
     />
-    <title>Aura Beauty - студия красоты</title>
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#fbf8f4" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="canonical" href="https://aura-beauty-pearl.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:site_name" content="Aura Beauty" />
+    <meta property="og:title" content="Aura Beauty - студия красоты на Петровке" />
+    <meta
+      property="og:description"
+      content="Премиальный уход, опытные специалисты и удобная онлайн-запись."
+    />
+    <meta property="og:url" content="https://aura-beauty-pearl.vercel.app/" />
+    <meta
+      property="og:image"
+      content="https://aura-beauty-pearl.vercel.app/assets/hero-model.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>Aura Beauty - студия красоты на Петровке</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,6 +35,24 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Aura Beauty",
+        "image": "https://aura-beauty-pearl.vercel.app/assets/hero-model.jpg",
+        "url": "https://aura-beauty-pearl.vercel.app/",
+        "telephone": "+7-495-123-45-67",
+        "priceRange": "₽₽₽",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ул. Петровка, 12",
+          "addressLocality": "Москва",
+          "addressCountry": "RU"
+        },
+        "openingHours": "Mo-Su 10:00-21:00"
+      }
+    </script>
   </head>
   <body>
     <header class="site-header">
@@ -36,7 +74,7 @@
         <a href="#packages">Пакеты процедур</a>
         <a href="#contacts">Контакты</a>
       </nav>
-      <a class="phone-link" href="tel:+79991234567">+7 (999) 123-45-67</a>
+      <a class="phone-link" href="tel:+74951234567">+7 (495) 123-45-67</a>
     </header>
 
     <main id="top">
@@ -166,12 +204,42 @@
         <div class="section contraindications" aria-labelledby="contra-title">
           <h2 id="contra-title">Противопоказания</h2>
           <div class="accordion">
-            <button type="button">Беременность и период лактации</button>
-            <button type="button">Заболевания кожи в острой стадии</button>
-            <button type="button">Онкологические заболевания</button>
-            <button type="button">Сахарный диабет в декомпенсации</button>
-            <button type="button">Индивидуальная непереносимость компонентов</button>
-            <button type="button">Повышенная температура, ОРВИ</button>
+            <div class="accordion-item">
+              <button type="button" aria-expanded="false" aria-controls="contra-1">Беременность и период лактации</button>
+              <div class="accordion-content" id="contra-1" hidden>
+                <p>Некоторые аппаратные и инъекционные процедуры переносятся до окончания периода лактации. Перед записью проконсультируйтесь со специалистом.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" aria-expanded="false" aria-controls="contra-2">Заболевания кожи в острой стадии</button>
+              <div class="accordion-content" id="contra-2" hidden>
+                <p>При воспалениях, высыпаниях и повреждениях кожи процедуру проводят только после консультации с врачом.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" aria-expanded="false" aria-controls="contra-3">Онкологические заболевания</button>
+              <div class="accordion-content" id="contra-3" hidden>
+                <p>Любые косметологические процедуры требуют предварительного согласования с лечащим врачом.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" aria-expanded="false" aria-controls="contra-4">Сахарный диабет в декомпенсации</button>
+              <div class="accordion-content" id="contra-4" hidden>
+                <p>Из-за особенностей заживления и чувствительности кожи необходима консультация врача и мастера.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" aria-expanded="false" aria-controls="contra-5">Индивидуальная непереносимость компонентов</button>
+              <div class="accordion-content" id="contra-5" hidden>
+                <p>Сообщите мастеру об аллергиях заранее. При необходимости мы проведём тест на небольшом участке кожи.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" aria-expanded="false" aria-controls="contra-6">Повышенная температура, ОРВИ</button>
+              <div class="accordion-content" id="contra-6" hidden>
+                <p>Запись лучше перенести до полного восстановления, чтобы процедура была комфортной и безопасной.</p>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -220,14 +288,13 @@
           <h2 id="booking-title">Онлайн-запись</h2>
           <div class="booking-panel">
             <div class="calendar">
-              <div class="calendar-head">Июнь 2026</div>
-              <div class="weekdays"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
-              <div class="days" aria-label="Выберите дату">
-                <button type="button" data-day="1">1</button><button type="button" data-day="2">2</button><button type="button" data-day="3">3</button><button type="button" data-day="4">4</button><button type="button" data-day="5">5</button><button type="button" data-day="6">6</button><button type="button" data-day="7">7</button>
-                <button type="button" data-day="8">8</button><button type="button" data-day="9">9</button><button type="button" data-day="10">10</button><button type="button" data-day="11">11</button><button type="button" class="active" data-day="12">12</button><button type="button" data-day="13">13</button><button type="button" data-day="14">14</button>
-                <button type="button" data-day="15">15</button><button type="button" data-day="16">16</button><button type="button" data-day="17">17</button><button type="button" data-day="18">18</button><button type="button" data-day="19">19</button><button type="button" data-day="20">20</button><button type="button" data-day="21">21</button>
-                <button type="button" data-day="22">22</button><button type="button" data-day="23">23</button><button type="button" data-day="24">24</button><button type="button" data-day="25">25</button><button type="button" data-day="26">26</button><button type="button" data-day="27">27</button><button type="button" data-day="28">28</button>
+              <div class="calendar-head">
+                <button class="calendar-nav" type="button" data-calendar-prev aria-label="Предыдущий месяц">‹</button>
+                <span data-calendar-label>Июнь 2026</span>
+                <button class="calendar-nav" type="button" data-calendar-next aria-label="Следующий месяц">›</button>
               </div>
+              <div class="weekdays"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+              <div class="days" aria-label="Выберите дату" aria-live="polite"></div>
             </div>
             <div class="times" aria-label="Выберите время">
               <button type="button">10:00</button>
@@ -241,7 +308,8 @@
               <button type="button">18:00</button>
             </div>
             <form class="booking-form">
-              <input type="hidden" name="date" value="12 июня 2026" />
+              <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <input type="hidden" name="date" value="" />
               <input type="hidden" name="time" value="12:00" />
               <label>
                 Ваше имя
@@ -262,7 +330,8 @@
                 </select>
               </label>
               <button class="button button-primary" type="submit">Записаться</button>
-              <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+              <p class="form-note">Нажимая кнопку, вы соглашаетесь с <button type="button" data-dialog-open="privacy-dialog">политикой конфиденциальности</button></p>
+              <p class="form-status" role="status" aria-live="polite"></p>
             </form>
           </div>
         </div>
@@ -323,7 +392,7 @@
           <p>Москва, ул. Петровка, 12. Ежедневно с 10:00 до 21:00.</p>
         </div>
         <div class="contact-actions">
-          <a class="button button-primary" href="tel:+79991234567">Позвонить</a>
+          <a class="button button-primary" href="tel:+74951234567">Позвонить</a>
           <a class="button button-ghost" href="#booking">Записаться</a>
         </div>
       </section>
@@ -336,22 +405,40 @@
       </div>
       <div class="footer-phone">
         <a href="tel:+74951234567">+7 (495) 123-45-67</a>
-        <span>Ежедневно 9:00-21:00</span>
+        <span>Ежедневно 10:00-21:00</span>
       </div>
       <nav class="footer-socials" aria-label="Социальные сети">
-        <a href="#contacts" aria-label="Instagram">◎</a>
-        <a href="#contacts" aria-label="VK">VK</a>
-        <a href="#contacts" aria-label="Telegram">↗</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a>
+        <a href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="VK">VK</a>
+        <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram">↗</a>
       </nav>
       <a class="footer-button" href="#booking">Записаться</a>
       <div class="footer-legal">
         <p>© 2026 AURA BEAUTY. Все права защищены.</p>
         <div>
-          <a href="#contacts">Политика конфиденциальности</a>
-          <a href="#contacts">Пользовательское соглашение</a>
+          <button type="button" data-dialog-open="privacy-dialog">Политика конфиденциальности</button>
+          <button type="button" data-dialog-open="terms-dialog">Пользовательское соглашение</button>
         </div>
       </div>
     </footer>
+
+    <dialog class="legal-dialog" id="privacy-dialog">
+      <div class="dialog-head">
+        <h2>Политика конфиденциальности</h2>
+        <button type="button" data-dialog-close aria-label="Закрыть">×</button>
+      </div>
+      <p>Данные из формы используются только для связи по поводу записи. Мы не публикуем и не передаём их третьим лицам, кроме сервисов, необходимых для обработки заявки.</p>
+      <p>Отправляя форму, вы соглашаетесь на обработку имени, телефона, выбранной услуги, даты и времени записи.</p>
+    </dialog>
+
+    <dialog class="legal-dialog" id="terms-dialog">
+      <div class="dialog-head">
+        <h2>Пользовательское соглашение</h2>
+        <button type="button" data-dialog-close aria-label="Закрыть">×</button>
+      </div>
+      <p>Информация на сайте носит ознакомительный характер. Итоговая стоимость и возможность проведения процедуры уточняются после консультации со специалистом.</p>
+      <p>Онлайн-заявка считается запросом на запись и подтверждается администратором по телефону.</p>
+    </dialog>
 
     <script src="script.js"></script>
   </body>

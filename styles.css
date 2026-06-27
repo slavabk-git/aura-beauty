@@ -50,6 +50,16 @@ select {
   font: inherit;
 }
 
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -323,6 +333,9 @@ p {
 }
 
 .section-head a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
   color: var(--accent-dark);
   font-size: 13px;
   font-weight: 800;
@@ -492,14 +505,20 @@ p {
   gap: 8px;
 }
 
-.accordion button {
-  position: relative;
-  width: 100%;
-  min-height: 40px;
-  padding: 10px 42px 10px 18px;
+.accordion-item {
   border: 1px solid var(--line);
   border-radius: 7px;
   background: rgba(255, 255, 255, 0.72);
+  overflow: hidden;
+}
+
+.accordion button {
+  position: relative;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 42px 10px 18px;
+  border: 0;
+  background: transparent;
   color: #3f352e;
   font-size: 13px;
   font-weight: 700;
@@ -518,11 +537,17 @@ p {
 
 .accordion button.active {
   background: #fff;
-  border-color: rgba(184, 121, 53, 0.58);
 }
 
 .accordion button.active::after {
   content: "-";
+}
+
+.accordion-content {
+  padding: 0 18px 14px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
 }
 
 .certificates-grid img {
@@ -569,7 +594,7 @@ p {
 
 .booking-panel {
   display: grid;
-  grid-template-columns: 0.8fr 0.9fr 1fr;
+  grid-template-columns: minmax(230px, 1fr) minmax(210px, 0.9fr);
   gap: 20px;
   padding: 18px;
   border: 1px solid var(--line);
@@ -578,10 +603,26 @@ p {
 }
 
 .calendar-head {
+  display: grid;
+  grid-template-columns: 40px 1fr 40px;
+  align-items: center;
   margin-bottom: 12px;
   font-size: 14px;
   font-weight: 800;
   text-align: center;
+}
+
+.calendar-nav {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--accent-dark);
+  font-size: 24px;
+  cursor: pointer;
 }
 
 .weekdays,
@@ -605,7 +646,7 @@ p {
 .days button {
   display: grid;
   place-items: center;
-  aspect-ratio: 1;
+  min-height: 36px;
   min-width: 0;
   border: 0;
   border-radius: 50%;
@@ -631,6 +672,21 @@ p {
 .days .active {
   background: var(--accent);
   color: #fff;
+}
+
+.days .calendar-empty {
+  min-height: 36px;
+}
+
+.days button:disabled {
+  color: #b9afa7;
+  cursor: not-allowed;
+}
+
+.days button:disabled:hover {
+  background: transparent;
+  color: #b9afa7;
+  transform: none;
 }
 
 .times {
@@ -659,7 +715,23 @@ p {
 
 .booking-form {
   display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
+}
+
+.honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.booking-form > label:last-of-type,
+.booking-form .form-note,
+.booking-form .form-status {
+  grid-column: 1 / -1;
 }
 
 .booking-form label {
@@ -690,13 +762,31 @@ p {
 .booking-form .button {
   width: 100%;
   min-height: 42px;
-  margin-top: 3px;
+  align-self: end;
 }
 
 .form-note {
   color: var(--muted);
   font-size: 10px;
   line-height: 1.35;
+}
+
+.form-note button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent-dark);
+  font: inherit;
+  font-weight: 800;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.form-status {
+  min-height: 18px;
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 800;
 }
 
 .packages {
@@ -886,6 +976,66 @@ p {
   gap: 18px 34px;
 }
 
+.footer-legal button {
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #8b827b;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.legal-dialog {
+  width: min(100% - 32px, 620px);
+  max-height: min(80vh, 680px);
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.legal-dialog::backdrop {
+  background: rgba(24, 21, 19, 0.54);
+  backdrop-filter: blur(4px);
+}
+
+.legal-dialog .dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.legal-dialog h2 {
+  font-size: 34px;
+}
+
+.legal-dialog p {
+  margin-top: 12px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.legal-dialog [data-dialog-close] {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface-warm);
+  color: var(--ink);
+  font-size: 26px;
+  cursor: pointer;
+}
+
 @media (max-width: 1120px) {
   .site-header {
     grid-template-columns: auto auto auto;
@@ -939,7 +1089,7 @@ p {
   }
 
   .booking-panel {
-    grid-template-columns: 0.9fr 1fr 1fr;
+    grid-template-columns: minmax(230px, 1fr) minmax(210px, 0.9fr);
   }
 
   .package-grid {
@@ -1017,12 +1167,8 @@ p {
   }
 
   .services-grid,
-  .specialists-grid,
-  .before-grid,
-  .certificates-grid,
-  .price-grid,
   .booking-panel {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .section,
@@ -1036,14 +1182,12 @@ p {
   }
 
   .service-card {
-    display: grid;
-    grid-template-columns: 38% 1fr;
-    min-height: 148px;
+    min-height: 220px;
   }
 
   .service-card img {
-    height: 100%;
-    aspect-ratio: auto;
+    height: auto;
+    aspect-ratio: 1.7;
   }
 
   .service-card p {
@@ -1051,6 +1195,16 @@ p {
   }
 
   .specialists-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .before-grid,
+  .certificates-grid,
+  .price-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
@@ -1087,13 +1241,15 @@ p {
   }
 
   .section-head {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 8px;
+    align-items: baseline;
+    flex-direction: row;
+    gap: 12px;
   }
 
   .service-card,
-  .package-card {
+  .package-card,
+  .booking-panel,
+  .booking-form {
     grid-template-columns: 1fr;
   }
 
@@ -1104,6 +1260,19 @@ p {
 
   .specialists-grid {
     grid-template-columns: 1fr;
+  }
+
+  .services-grid,
+  .before-grid,
+  .certificates-grid,
+  .price-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form > label:last-of-type,
+  .booking-form .form-note,
+  .booking-form .form-status {
+    grid-column: auto;
   }
 
   .package-card img {

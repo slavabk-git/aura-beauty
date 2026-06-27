@@ -44,3 +44,10 @@ docker compose up --build
 - Replaced low-resolution screenshot crops with the user's full-quality generated assets.
 - Updated hero, service, before/after, package, and contact background images.
 - Adjusted before/after image ratio to 4:3 and restored captions below the cards.
+
+## Update - 2026-06-27 QA and booking
+- Checked 375 px, 768 px, and 1440 px layouts with browser screenshots.
+- Improved tablet grids, calendar touch targets, keyboard focus, accordion content, and legal dialogs.
+- Added a dynamic calendar, consistent phone/hours, SEO, structured data, favicon, and social metadata.
+- Added `/api/booking` for Telegram delivery using `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
+- Telegram delivery remains inactive until both environment variables are configured in Vercel.
