@@ -183,20 +183,46 @@
             <a href="#contacts">Все работы</a>
           </div>
           <div class="before-grid">
-            <article>
-              <img src="assets/before-nails.jpg" alt="Маникюр до и после" />
+            <article class="comparison-card">
+              <div class="comparison" data-comparison style="--comparison-position: 50%">
+                <img class="comparison-image" src="assets/comparison-nails-before.jpg" alt="Ногти до маникюра" />
+                <div class="comparison-after" aria-hidden="true">
+                  <img class="comparison-image" src="assets/comparison-nails-after.jpg" alt="" />
+                </div>
+                <span class="comparison-label comparison-label-before">До</span>
+                <span class="comparison-label comparison-label-after">После</span>
+                <span class="comparison-handle" aria-hidden="true"><span>↔</span></span>
+                <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Сравнить маникюр до и после" />
+              </div>
               <h3>Маникюр</h3>
             </article>
-            <article>
-              <img src="assets/before-face.jpg" alt="Уход за лицом до и после" />
+            <article class="comparison-card">
+              <div class="comparison" data-comparison style="--comparison-position: 50%">
+                <img class="comparison-image" src="assets/comparison-face-before.jpg" alt="Кожа лица до процедуры" />
+                <div class="comparison-after" aria-hidden="true">
+                  <img class="comparison-image" src="assets/comparison-face-after.jpg" alt="" />
+                </div>
+                <span class="comparison-label comparison-label-before">До</span>
+                <span class="comparison-label comparison-label-after">После</span>
+                <span class="comparison-handle" aria-hidden="true"><span>↔</span></span>
+                <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Сравнить кожу лица до и после процедуры" />
+              </div>
               <h3>Уход за лицом</h3>
             </article>
-            <article>
-              <img src="assets/before-hair.jpg" alt="Окрашивание и укладка до и после" />
+            <article class="comparison-card">
+              <div class="comparison" data-comparison style="--comparison-position: 50%">
+                <img class="comparison-image" src="assets/comparison-hair-before.jpg" alt="Волосы до окрашивания и укладки" />
+                <div class="comparison-after" aria-hidden="true">
+                  <img class="comparison-image" src="assets/comparison-hair-after.jpg" alt="" />
+                </div>
+                <span class="comparison-label comparison-label-before">До</span>
+                <span class="comparison-label comparison-label-after">После</span>
+                <span class="comparison-handle" aria-hidden="true"><span>↔</span></span>
+                <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Сравнить волосы до и после окрашивания и укладки" />
+              </div>
               <h3>Окрашивание и укладка</h3>
             </article>
           </div>
-          <div class="slider-dots" aria-hidden="true"><span></span><span></span><span></span></div>
         </div>
       </section>
 

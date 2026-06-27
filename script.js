@@ -13,6 +13,7 @@ const calendarDays = document.querySelector(".days");
 const calendarLabel = document.querySelector("[data-calendar-label]");
 const previousMonthButton = document.querySelector("[data-calendar-prev]");
 const nextMonthButton = document.querySelector("[data-calendar-next]");
+const comparisonRanges = document.querySelectorAll(".comparison-range");
 
 const today = new Date();
 today.setHours(0, 0, 0, 0);
@@ -35,6 +36,23 @@ const dateFormatter = new Intl.DateTimeFormat("ru-RU", {
   day: "numeric",
   month: "long",
   year: "numeric",
+});
+
+comparisonRanges.forEach((range) => {
+  const comparison = range.closest("[data-comparison]");
+
+  const updateComparison = () => {
+    const value = Number(range.value);
+    comparison?.style.setProperty("--comparison-position", `${value}%`);
+    range.setAttribute("aria-valuetext", `${value}% фотографии после`);
+  };
+
+  range.addEventListener("input", updateComparison);
+  range.addEventListener("dblclick", () => {
+    range.value = "50";
+    updateComparison();
+  });
+  updateComparison();
 });
 
 function closeMenu() {

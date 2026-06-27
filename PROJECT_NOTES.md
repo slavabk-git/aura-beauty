@@ -51,3 +51,9 @@ docker compose up --build
 - Added a dynamic calendar, consistent phone/hours, SEO, structured data, favicon, and social metadata.
 - Added `/api/booking` for Telegram delivery using `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 - Telegram delivery remains inactive until both environment variables are configured in Vercel.
+
+## Update - 2026-06-27 Interactive comparisons
+- Split all three before/after collages into six optimized image assets.
+- Replaced static collages with draggable comparison sliders for nails, facial care, and hair.
+- Verified range controls at mobile and desktop sizes, including keyboard operation.
+- Telegram booking was activated and confirmed with a successful production test.
