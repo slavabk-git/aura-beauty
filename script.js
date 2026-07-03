@@ -122,7 +122,11 @@ function renderCalendar() {
 
     button.type = "button";
     button.textContent = String(day);
-    button.dataset.date = date.toISOString().slice(0, 10);
+    button.dataset.date = [
+      year,
+      String(month + 1).padStart(2, "0"),
+      String(day).padStart(2, "0"),
+    ].join("-");
     button.disabled = isPast;
     button.classList.toggle("active", isSelected);
     button.setAttribute("aria-pressed", String(isSelected));
