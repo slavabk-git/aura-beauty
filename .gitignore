@@ -6,3 +6,6 @@ dist/
 *preview*.png
 coverage/
 .vercel
+.env
+.env.*
+!.env.example
